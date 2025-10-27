@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+*.egg-info/
+
+# Virtual envs
+.venv/
+.project-venv/
+venv/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Data & models (keep if you really need them tracked)
+models/*.pkl
+*.zip
+
+# Jupyter
+*.ipynb_checkpoints/
